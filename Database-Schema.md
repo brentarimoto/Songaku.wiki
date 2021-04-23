@@ -17,7 +17,7 @@
 |----------------|-----------|-----------------------|
 | id             | integer   | not null, primary key | 
 | title          | string    | not null              |
-| length         | decimal   | not null, unique      |
+| length         | decimal   | not null              |
 | url            | string    | not null, unique      |
 | genreId        | integer   | not null              |
 
