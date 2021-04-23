@@ -1,7 +1,7 @@
 # Welcome to the Songaku wiki!
 
-Songaku, a [SoundCloud] inspired project, is an audio streaming/sharing website that allows users to
-upload music to its database. Users can signup/login to create their own playlists, comment on, like, and organize
+Songaku, a [SoundCloud] inspired project, is an audio streaming/sharing website that allows users to upload and
+listen to music through its database and AWS. Users can signup/login to create their own playlists, comment on, like, and organize
 music in the existing database of music.
 
 ## [API Documentation]
