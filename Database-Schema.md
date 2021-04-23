@@ -8,8 +8,8 @@
 | email          | string    | not null, unique      |
 | userName       | string    | not null, unique      |
 | hashedPassword | string    | not null, unique      |
-| firstName      | string    | not null              |
-| lastName       | string    | not null              |
+| firstName      | string    |                       |
+| lastName       | string    |                       |
 
 ## `music`
 
@@ -27,8 +27,8 @@
 |----------------|-----------|-----------------------|
 | id             | integer   | not null, primary key | 
 | userId         | integer   | not null              |
-| musicId        | integer   | not null, unique      |
-| album          | string    | not null, unique      |
+| musicId        | integer   | not null              |
+| album          | string    | not null              |
 
 ## `playlist`
 
@@ -36,7 +36,7 @@
 |----------------|-----------|-----------------------|
 | id             | integer   | not null, primary key | 
 | userId         | integer   | not null              |
-| musicId        | integer   | not null, unique      |
+| musicId        | integer   | not null,             |
 
 ## `comment`
 
@@ -44,7 +44,7 @@
 |----------------|-----------|-----------------------|
 | id             | integer   | not null, primary key | 
 | userId         | integer   | not null              |
-| musicId        | integer   | not null, unique      |
+| musicId        | integer   | not null,             |
 
 ## `like`
 
@@ -52,7 +52,7 @@
 |----------------|-----------|-----------------------|
 | id             | integer   | not null, primary key | 
 | userId         | integer   | not null              |
-| musicId        | integer   | not null, unique      |
+| musicId        | integer   | not null,             |
 
 ## `genre`
 
