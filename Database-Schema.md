@@ -61,4 +61,5 @@
 | id             | integer   | not null, primary key | 
 | name           | string    | not null              |
 
+![](./wiki/Songaku_Starter_Schema.JPG)
 
