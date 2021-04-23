@@ -19,16 +19,9 @@
 | title          | string    | not null              |
 | length         | decimal   | not null              |
 | url            | string    | not null, unique      |
-| genreId        | integer   | not null              |
-
-## `owner`
-
-| column name    | data type | details               |
-|----------------|-----------|-----------------------|
-| id             | integer   | not null, primary key | 
-| userId         | integer   | not null              |
-| musicId        | integer   | not null              |
 | album          | string    | not null              |
+| userId         | integer   | not null              |
+| genreId        | integer   | not null              |
 
 ## `playlist`
 
