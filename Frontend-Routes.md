@@ -24,13 +24,13 @@ This page will render a form and demo button for a user to log into an existing 
 
 * `/login`
 
-## /user/:id
+## /user
 
 ### User Page
 
 This page will render all games in database and allow users to filter and order through specified options. 
 
-* `/user`
+* `/user/:id`
 
 ## /music
 
