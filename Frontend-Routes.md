@@ -2,7 +2,7 @@
 
 ## /
 
-### Home Page (Unauthorized)
+### Home Page
 
 This page displays the home screen with randomly generated music, login form, demo button, and signup form
 
