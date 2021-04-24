@@ -34,17 +34,17 @@ This page will render the page with all user information including songs, and pl
 
 ### User Page
 
-This page will render the page with all user information including songs, and playlists 
+This page will render all the user's songs 
 
 * `/user/songs`
 
 ### Playlist Page
 
-This page will render the page with all user's playlists 
+This page will render all the user's playlists 
 
 * `/user/playlists`
 
-This page will render the page with all user information including songs, and playlists 
+This page will render the user's specific playlist 
 
 * `/user/playlists/:id`
 
