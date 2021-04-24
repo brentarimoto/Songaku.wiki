@@ -8,8 +8,6 @@
 | email          | string    | not null, unique      |
 | userName       | string    | not null, unique      |
 | hashedPassword | string    | not null, unique      |
-| firstName      | string    |                       |
-| lastName       | string    |                       |
 
 ## `music`
 
@@ -17,7 +15,6 @@
 |----------------|-----------|-----------------------|
 | id             | integer   | not null, primary key | 
 | title          | string    | not null              |
-| length         | decimal   | not null              |
 | url            | string    | not null, unique      |
 | album          | string    | not null              |
 | userId         | integer   | not null              |
