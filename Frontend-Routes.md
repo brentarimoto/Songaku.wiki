@@ -28,15 +28,31 @@ This page will render a form and demo button for a user to log into an existing 
 
 ### User Page
 
-This page will render all games in database and allow users to filter and order through specified options. 
+This page will render the page with all user information including songs, and playlists 
 
-* `/user/:id`
+* `/user`
 
-## /music
+### User Page
 
-### Music Page
+This page will render the page with all user information including songs, and playlists 
 
-This page will render info .
+* `/user/songs`
+
+### Playlist Page
+
+This page will render the page with all user's playlists 
+
+* `/user/playlists`
+
+This page will render the page with all user information including songs, and playlists 
+
+* `/user/playlists/:id`
+
+## /song
+
+### Song Page
+
+This page will render info About 
 
 * `/music`
 
