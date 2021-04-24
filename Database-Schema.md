@@ -29,7 +29,7 @@
 |----------------|-----------|-----------------------|
 | id             | integer   | not null, primary key | 
 | userId         | integer   | not null              |
-| musicId        | integer   | not null,             |
+| songId         | integer   | not null,             |
 
 ## `comment`
 
@@ -37,7 +37,7 @@
 |----------------|-----------|-----------------------|
 | id             | integer   | not null, primary key | 
 | userId         | integer   | not null              |
-| musicId        | integer   | not null,             |
+| songId         | integer   | not null,             |
 
 ## `like`
 
@@ -45,7 +45,7 @@
 |----------------|-----------|-----------------------|
 | id             | integer   | not null, primary key | 
 | userId         | integer   | not null              |
-| musicId        | integer   | not null,             |
+| songId         | integer   | not null,             |
 
 ## `genre`
 
