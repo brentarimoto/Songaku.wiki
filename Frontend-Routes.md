@@ -52,7 +52,7 @@ This page will render the user's specific playlist
 
 ### Song Page
 
-This page will render a specific song information
+This page will render a specific song
 
 * `/music`
 
