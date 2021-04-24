@@ -56,14 +56,6 @@ This page will render a specific song
 
 * `/music`
 
-## /playlist
-
-### Playlist Page
-
-This page will render all of the games the user has added to their library (played, wants to play, currently playing)
-
-* `/playlist`
-
 ## /notFound
 
 ### Errors Page
