@@ -54,7 +54,7 @@ This page will render the user's specific playlist
 
 This page will render a specific song
 
-* `/music`
+* `/song/:id`
 
 ## /notFound
 
