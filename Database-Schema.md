@@ -9,7 +9,7 @@
 | userName       | string    | not null, unique      |
 | hashedPassword | string    | not null, unique      |
 
-## `music`
+## `songs`
 
 | column name    | data type | details               |
 |----------------|-----------|-----------------------|
@@ -20,7 +20,7 @@
 | userId         | integer   | not null              |
 | genreId        | integer   | not null              |
 
-## `playlist`
+## `playlists`
 
 | column name    | data type | details               |
 |----------------|-----------|-----------------------|
@@ -28,7 +28,16 @@
 | userId         | integer   | not null              |
 | songId         | integer   | not null,             |
 
-## `comment`
+## `comments`
+
+| column name    | data type | details               |
+|----------------|-----------|-----------------------|
+| id             | integer   | not null, primary key | 
+| userId         | integer   | not null              |
+| songId         | integer   | not null,             |
+| comment        | integer   | not null,             |
+
+## `likes`
 
 | column name    | data type | details               |
 |----------------|-----------|-----------------------|
@@ -36,15 +45,7 @@
 | userId         | integer   | not null              |
 | songId         | integer   | not null,             |
 
-## `like`
-
-| column name    | data type | details               |
-|----------------|-----------|-----------------------|
-| id             | integer   | not null, primary key | 
-| userId         | integer   | not null              |
-| songId         | integer   | not null,             |
-
-## `genre`
+## `genres`
 
 | column name    | data type | details               |
 |----------------|-----------|-----------------------|
