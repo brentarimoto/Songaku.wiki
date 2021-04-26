@@ -9,7 +9,7 @@ Songaku, a SoundCloud clone, is a website for users to upload, stream, and organ
 
 ## 3. Songs
 
-* Logged in users can add or delete their songs.
+* Logged in users can view, add, or delete their songs.
 * Logged in users can edit their song info.
 * All users can listen to any song.
 
@@ -17,7 +17,7 @@ Songaku, a SoundCloud clone, is a website for users to upload, stream, and organ
 
 * Logged in users can comment on a song.
 * Logged in users can edit or delete their own comment.
-* All users can view comments on song.
+* All users can view comments on a song.
 
 ## 5. Production README
 
